@@ -22,7 +22,7 @@ Space Shuttle Inc rents out self-flying shuttles and lets customers build their 
 
 ## Manual testing
 
-The test documentation behind the stand is on my [portfolio site](https://alex-menshikov-qa.github.io/): a [mind map](https://alex-menshikov-qa.github.io/mind-map.html) of the order form, [UI](https://alex-menshikov-qa.github.io/check-list-web.html) and [API](https://alex-menshikov-qa.github.io/check-list-api.html) checklists, a [field-validation table](https://alex-menshikov-qa.github.io/field-validation.html), and [mobile test cases](https://alex-menshikov-qa.github.io/test-cases-mobile.html), along with [the bugs they found](https://alex-menshikov-qa.github.io/bug-reports.html).
+The test documentation behind the stand is on my [portfolio site](https://alex-menshikov-qa.github.io/): a [mind map](https://alex-menshikov-qa.github.io/mind-map.html) of the order form, [UI](https://alex-menshikov-qa.github.io/check-list-web.html) and [API](https://alex-menshikov-qa.github.io/check-list-api.html) checklists, a [field-validation table](https://alex-menshikov-qa.github.io/field-validation.html), and [mobile test cases](https://alex-menshikov-qa.github.io/test-cases-mobile.html), along with [the bugs I found with them](https://alex-menshikov-qa.github.io/bug-reports.html).
 
 The same site holds my game testing work: a [genre-by-genre guide](https://alex-menshikov-qa.github.io/genre-guide.html) to writing LQA checklists, [the LQA checklists](https://alex-menshikov-qa.github.io/lqa-checklists.html) themselves, and bug reports from [a released poker game](https://alex-menshikov-qa.github.io/poker-bugs.html) and [games I play](https://alex-menshikov-qa.github.io/player-bugs.html).
 
