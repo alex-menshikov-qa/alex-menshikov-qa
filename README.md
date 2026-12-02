@@ -4,6 +4,8 @@ Senior QA Engineer with 10+ years in game QA, functional and localization. I was
 
 This profile is the hands-on side of my CV: you can check how I work without taking my word for it. It holds a test stand I designed and had built with Claude Code, the Python test suites I wrote for it (pytest, Selenium, running in GitHub Actions with a public Allure report), and the manual test documentation the stand is based on.
 
+All of it, together with my game testing work, is also on my portfolio site: **[alex-menshikov-qa.github.io](https://alex-menshikov-qa.github.io/)**
+
 ## Space Shuttle Inc: the test stand
 
 [![CI](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand/actions/workflows/ci.yml/badge.svg)](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand/actions/workflows/ci.yml)
@@ -14,7 +16,7 @@ This profile is the hands-on side of my CV: you can check how I work without tak
 Space Shuttle Inc rents out self-flying shuttles and lets customers build their own at the Shipyard. Behind the story is a web app with a REST API and a PostgreSQL database, made to be tested.
 
 - **I designed it.** The requirements come from my manual test documentation, and so do its seeded defects: 41 of the 48 switchable defects reproduce bugs from my own bug reports.
-- **Claude Code built it** to those requirements: the app, the database, Docker, and CI. I reviewed every stage before it was merged; the plan and the decisions are in [PLAN.md](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand/blob/main/PLAN.md).
+- **Claude Code built it** to those requirements: the app, the database, Docker, and CI. I reviewed every stage before it was merged; the plan and the decisions are in [PLAN.md](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand/blob/main/docs/PLAN.md).
 - **The test suites are mine.** 29 UI tests (pytest, Selenium WebDriver, Chrome and Firefox) and 21 API tests (pytest, Requests), running in GitHub Actions on every push, with the Allure report published from `main`.
 - **Moved here from my earlier repos** ([stellar-burgers-ui-tests](https://github.com/alex-menshikov-qa/stellar-burgers-ui-tests), [scooter-ui-tests](https://github.com/alex-menshikov-qa/scooter-ui-tests), [scooter-api-tests](https://github.com/alex-menshikov-qa/scooter-api-tests)): new locators, data and URLs for the stand, and a few fixes on the way.
 
