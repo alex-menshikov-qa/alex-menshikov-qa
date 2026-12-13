@@ -17,7 +17,7 @@ Space Shuttle Inc rents out self-flying shuttles and lets customers build their 
 
 - **I designed it.** The requirements come from my manual test documentation, and so do its seeded defects: 41 of the 48 switchable defects reproduce bugs from my own bug reports.
 - **Claude Code built it** to those requirements: the app, the database, Docker, and CI. I reviewed every stage before it was merged; the plan and the decisions are in [PLAN.md](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand/blob/main/docs/PLAN.md).
-- **The test suites are mine.** 29 UI tests (pytest, Selenium WebDriver, Chrome and Firefox) and 21 API tests (pytest, Requests), running in GitHub Actions on every push, with the Allure report published from `main`.
+- **The test suites are mine.** 29 UI tests (pytest, Selenium WebDriver, Chrome and Firefox) and 21 API tests (pytest, Requests), running in GitHub Actions on pushes to `main` and on pull requests, with the Allure report published from `main`.
 - **I adapted my existing test suites to it:** new locators, test data and URLs, and a few fixes on the way.
 
 ## Manual testing
@@ -28,7 +28,7 @@ The same site holds my game testing work: a [genre-by-genre guide](https://alex-
 
 ## Game credits
 
-World of Warcraft: Midnight · Overwatch · Diablo IV: Lord of Hatred · Dispatch · Aliens: Dark Descent · Rogue Legacy 2
+World of Warcraft: Midnight · World of Warcraft: Forever · Overwatch · Diablo IV: Lord of Hatred · Dispatch · Aliens: Dark Descent · Rogue Legacy 2
 
 All 19, with screenshots of the credits: [The Vault](https://alex-menshikov-qa.github.io/vault.html)
 
